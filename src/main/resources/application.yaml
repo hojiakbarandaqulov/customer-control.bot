@@ -1,0 +1,15 @@
+spring:
+  application:
+    name: customer-control
+  datasource:
+    driver-class-name: org.postgresql.Driver
+    url: ${JDBC_URL:jdbc:postgresql://45.138.159.253:5432/customer_control}
+    username: ${JDBC_USERNAME:customer_control_bot}
+    password: ${JDBC_PASSWORD:root}
+  jpa:
+    hibernate:
+      ddl-auto: update
+
+bot:
+  token: ${BOT_TOKEN:8567096970:AAFIXj8odRgJNU8f8tZ2xW5f50dYoKClH1A}
+  username: ${BOT_USERNAME:@TASHSZ_avto_jadval_bot}
